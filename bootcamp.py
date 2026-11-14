@@ -16,6 +16,8 @@ import requests
 import yaml
 from bs4 import BeautifulSoup
 
+import utils.transport
+import utils.session
 LLM_URL = os.getenv("LLM_URL", "http://127.0.0.1:8080/v1/chat/completions")
 MODEL_NAME = os.getenv("MODEL_NAME", "Qwen3-4B-Q4_K_M-local")
 ZERO_COST = os.getenv("ZERO_COST", "true").lower() == "true"
